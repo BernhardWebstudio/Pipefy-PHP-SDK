@@ -10,7 +10,7 @@
     "require-dev": {
         "overblog/graphql-php-generator": "^0.12.6",
         "symfony/expression-language": "^6.0.3",
-        "rector/rector": "^0.12.15",
+        "rector/rector": "^2.9.7",
         "symplify/easy-coding-standard": "*",
         "phpstan/phpstan": "*",
         "gmostafa/php-graphql-oqm": "^1.3"
