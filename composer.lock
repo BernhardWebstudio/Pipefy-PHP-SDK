@@ -1450,34 +1450,30 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "10.0.19",
+            "version": "13.3.28",
             "source": {
                 "type": "git",
-                "url": "https://github.com/symplify/easy-coding-standard.git",
-                "reference": "f38070ac6ec8c83ccabc51147c2089890a38ed7c"
+                "url": "https://github.com/ecsphp/ecs.git",
+                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symplify/easy-coding-standard/zipball/f38070ac6ec8c83ccabc51147c2089890a38ed7c",
-                "reference": "f38070ac6ec8c83ccabc51147c2089890a38ed7c",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/ced6855dae5d666f49ed41f96add344d6e0ab938",
+                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.1"
+                "php": ">=7.2"
             },
             "conflict": {
-                "friendsofphp/php-cs-fixer": "<3.0",
-                "squizlabs/php_codesniffer": "<3.6"
+                "friendsofphp/php-cs-fixer": "<3.95.20",
+                "phpcsstandards/php_codesniffer": "<4.0.4",
+                "symplify/coding-standard": "<13.0"
             },
             "bin": [
                 "bin/ecs"
             ],
             "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-main": "9.5-dev"
-                }
-            },
             "autoload": {
                 "files": [
                     "bootstrap.php"
@@ -1487,21 +1483,18 @@
             "license": [
                 "MIT"
             ],
-            "description": "Prefixed scoped version of ECS package",
-            "support": {
-                "source": "https://github.com/symplify/easy-coding-standard/tree/10.0.19"
-            },
-            "funding": [
-                {
-                    "url": "https://www.paypal.me/rectorphp",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/tomasvotruba",
-                    "type": "github"
-                }
+            "description": "Use Coding Standard with 0-knowledge of PHP-CS-Fixer and PHP_CodeSniffer",
+            "keywords": [
+                "Code style",
+                "automation",
+                "fixer",
+                "static analysis"
             ],
-            "time": "2022-01-26T01:15:43+00:00"
+            "support": {
+                "issues": "https://github.com/ecsphp/ecs/issues",
+                "source": "https://github.com/ecsphp/ecs/tree/13.3.28"
+            },
+            "time": "2026-12-22T15:07:40+00:00"
         },
         {
             "name": "webonyx/graphql-php",
@@ -1572,10 +1565,10 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
