@@ -9,7 +9,7 @@
     "keywords": ["GraphQL", "Pipefy"],
     "require-dev": {
         "overblog/graphql-php-generator": "^0.12.6",
-        "symfony/expression-language": "^6.0.3",
+        "symfony/expression-language": "^8.2.2",
         "rector/rector": "^0.12.15",
         "symplify/easy-coding-standard": "*",
         "phpstan/phpstan": "*",
