@@ -11,7 +11,9 @@ class RecordsImportationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCreatedBy(RecordsImportationCreatedByArgumentsObject $recordsImportationCreatedByArgumentsObject = null): UserQueryObject
+    public function selectCreatedBy(
+        RecordsImportationCreatedByArgumentsObject $recordsImportationCreatedByArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('createdBy');
         if ($recordsImportationCreatedByArgumentsObject !== null) {

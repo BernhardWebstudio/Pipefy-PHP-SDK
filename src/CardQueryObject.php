@@ -22,7 +22,9 @@ class CardQueryObject extends QueryObject
         return $userQueryObject;
     }
 
-    public function selectAttachments(CardAttachmentsArgumentsObject $cardAttachmentsArgumentsObject = null): AttachmentQueryObject
+    public function selectAttachments(
+        CardAttachmentsArgumentsObject $cardAttachmentsArgumentsObject = null
+    ): AttachmentQueryObject
     {
         $attachmentQueryObject = new AttachmentQueryObject('attachments');
         if ($cardAttachmentsArgumentsObject !== null) {
@@ -40,7 +42,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCardAssignees(CardCardAssigneesArgumentsObject $cardCardAssigneesArgumentsObject = null): CardAssigneeQueryObject
+    public function selectCardAssignees(
+        CardCardAssigneesArgumentsObject $cardCardAssigneesArgumentsObject = null
+    ): CardAssigneeQueryObject
     {
         $cardAssigneeQueryObject = new CardAssigneeQueryObject('cardAssignees');
         if ($cardCardAssigneesArgumentsObject !== null) {
@@ -65,7 +69,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectChildRelations(CardChildRelationsArgumentsObject $cardChildRelationsArgumentsObject = null): CardRelationshipQueryObject
+    public function selectChildRelations(
+        CardChildRelationsArgumentsObject $cardChildRelationsArgumentsObject = null
+    ): CardRelationshipQueryObject
     {
         $cardRelationshipQueryObject = new CardRelationshipQueryObject('child_relations');
         if ($cardChildRelationsArgumentsObject !== null) {
@@ -119,7 +125,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCurrentLateness(CardCurrentLatenessArgumentsObject $cardCurrentLatenessArgumentsObject = null): cardLatenessQueryObject
+    public function selectCurrentLateness(
+        CardCurrentLatenessArgumentsObject $cardCurrentLatenessArgumentsObject = null
+    ): cardLatenessQueryObject
     {
         $cardLatenessQueryObject = new cardLatenessQueryObject('currentLateness');
         if ($cardCurrentLatenessArgumentsObject !== null) {
@@ -130,7 +138,9 @@ class CardQueryObject extends QueryObject
         return $cardLatenessQueryObject;
     }
 
-    public function selectCurrentPhase(CardCurrentPhaseArgumentsObject $cardCurrentPhaseArgumentsObject = null): PhaseQueryObject
+    public function selectCurrentPhase(
+        CardCurrentPhaseArgumentsObject $cardCurrentPhaseArgumentsObject = null
+    ): PhaseQueryObject
     {
         $phaseQueryObject = new PhaseQueryObject('current_phase');
         if ($cardCurrentPhaseArgumentsObject !== null) {
@@ -169,7 +179,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectExpiration(CardExpirationArgumentsObject $cardExpirationArgumentsObject = null): CardExpirationQueryObject
+    public function selectExpiration(
+        CardExpirationArgumentsObject $cardExpirationArgumentsObject = null
+    ): CardExpirationQueryObject
     {
         $cardExpirationQueryObject = new CardExpirationQueryObject('expiration');
         if ($cardExpirationArgumentsObject !== null) {
@@ -212,7 +224,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectInboxEmails(CardInboxEmailsArgumentsObject $cardInboxEmailsArgumentsObject = null): InboxEmailQueryObject
+    public function selectInboxEmails(
+        CardInboxEmailsArgumentsObject $cardInboxEmailsArgumentsObject = null
+    ): InboxEmailQueryObject
     {
         $inboxEmailQueryObject = new InboxEmailQueryObject('inbox_emails');
         if ($cardInboxEmailsArgumentsObject !== null) {
@@ -241,7 +255,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectParentRelations(CardParentRelationsArgumentsObject $cardParentRelationsArgumentsObject = null): CardRelationshipQueryObject
+    public function selectParentRelations(
+        CardParentRelationsArgumentsObject $cardParentRelationsArgumentsObject = null
+    ): CardRelationshipQueryObject
     {
         $cardRelationshipQueryObject = new CardRelationshipQueryObject('parent_relations');
         if ($cardParentRelationsArgumentsObject !== null) {
@@ -259,7 +275,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhasesHistory(CardPhasesHistoryArgumentsObject $cardPhasesHistoryArgumentsObject = null): PhaseDetailQueryObject
+    public function selectPhasesHistory(
+        CardPhasesHistoryArgumentsObject $cardPhasesHistoryArgumentsObject = null
+    ): PhaseDetailQueryObject
     {
         $phaseDetailQueryObject = new PhaseDetailQueryObject('phases_history');
         if ($cardPhasesHistoryArgumentsObject !== null) {
@@ -288,7 +306,9 @@ class CardQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectSubtitles(CardSubtitlesArgumentsObject $cardSubtitlesArgumentsObject = null): CardFieldQueryObject
+    public function selectSubtitles(
+        CardSubtitlesArgumentsObject $cardSubtitlesArgumentsObject = null
+    ): CardFieldQueryObject
     {
         $cardFieldQueryObject = new CardFieldQueryObject('subtitles');
         if ($cardSubtitlesArgumentsObject !== null) {
@@ -317,7 +337,9 @@ class CardQueryObject extends QueryObject
         return $summaryQueryObject;
     }
 
-    public function selectSummaryAttributes(CardSummaryAttributesArgumentsObject $cardSummaryAttributesArgumentsObject = null): SummaryQueryObject
+    public function selectSummaryAttributes(
+        CardSummaryAttributesArgumentsObject $cardSummaryAttributesArgumentsObject = null
+    ): SummaryQueryObject
     {
         $summaryQueryObject = new SummaryQueryObject('summary_attributes');
         if ($cardSummaryAttributesArgumentsObject !== null) {
@@ -328,7 +350,9 @@ class CardQueryObject extends QueryObject
         return $summaryQueryObject;
     }
 
-    public function selectSummaryFields(CardSummaryFieldsArgumentsObject $cardSummaryFieldsArgumentsObject = null): SummaryQueryObject
+    public function selectSummaryFields(
+        CardSummaryFieldsArgumentsObject $cardSummaryFieldsArgumentsObject = null
+    ): SummaryQueryObject
     {
         $summaryQueryObject = new SummaryQueryObject('summary_fields');
         if ($cardSummaryFieldsArgumentsObject !== null) {

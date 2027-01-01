@@ -18,7 +18,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectChildrenRelations(PipeChildrenRelationsArgumentsObject $pipeChildrenRelationsArgumentsObject = null): PipeRelationQueryObject
+    public function selectChildrenRelations(
+        PipeChildrenRelationsArgumentsObject $pipeChildrenRelationsArgumentsObject = null
+    ): PipeRelationQueryObject
     {
         $pipeRelationQueryObject = new PipeRelationQueryObject('childrenRelations');
         if ($pipeChildrenRelationsArgumentsObject !== null) {
@@ -92,7 +94,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectFieldConditions(PipeFieldConditionsArgumentsObject $pipeFieldConditionsArgumentsObject = null): FieldConditionQueryObject
+    public function selectFieldConditions(
+        PipeFieldConditionsArgumentsObject $pipeFieldConditionsArgumentsObject = null
+    ): FieldConditionQueryObject
     {
         $fieldConditionQueryObject = new FieldConditionQueryObject('fieldConditions');
         if ($pipeFieldConditionsArgumentsObject !== null) {
@@ -117,7 +121,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectImprovementSetting(PipeImprovementSettingArgumentsObject $pipeImprovementSettingArgumentsObject = null): ImprovementSettingQueryObject
+    public function selectImprovementSetting(
+        PipeImprovementSettingArgumentsObject $pipeImprovementSettingArgumentsObject = null
+    ): ImprovementSettingQueryObject
     {
         $improvementSettingQueryObject = new ImprovementSettingQueryObject('improvementSetting');
         if ($pipeImprovementSettingArgumentsObject !== null) {
@@ -185,7 +191,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectOrganization(PipeOrganizationArgumentsObject $pipeOrganizationArgumentsObject = null): OrganizationQueryObject
+    public function selectOrganization(
+        PipeOrganizationArgumentsObject $pipeOrganizationArgumentsObject = null
+    ): OrganizationQueryObject
     {
         $organizationQueryObject = new OrganizationQueryObject('organization');
         if ($pipeOrganizationArgumentsObject !== null) {
@@ -196,7 +204,9 @@ class PipeQueryObject extends QueryObject
         return $organizationQueryObject;
     }
 
-    public function selectParentsRelations(PipeParentsRelationsArgumentsObject $pipeParentsRelationsArgumentsObject = null): PipeRelationQueryObject
+    public function selectParentsRelations(
+        PipeParentsRelationsArgumentsObject $pipeParentsRelationsArgumentsObject = null
+    ): PipeRelationQueryObject
     {
         $pipeRelationQueryObject = new PipeRelationQueryObject('parentsRelations');
         if ($pipeParentsRelationsArgumentsObject !== null) {
@@ -218,7 +228,9 @@ class PipeQueryObject extends QueryObject
         return $phaseQueryObject;
     }
 
-    public function selectPreferences(PipePreferencesArgumentsObject $pipePreferencesArgumentsObject = null): RepoPreferenceQueryObject
+    public function selectPreferences(
+        PipePreferencesArgumentsObject $pipePreferencesArgumentsObject = null
+    ): RepoPreferenceQueryObject
     {
         $repoPreferenceQueryObject = new RepoPreferenceQueryObject('preferences');
         if ($pipePreferencesArgumentsObject !== null) {
@@ -236,7 +248,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPublicFormSettings(PipePublicFormSettingsArgumentsObject $pipePublicFormSettingsArgumentsObject = null): PublicFormSettingsQueryObject
+    public function selectPublicFormSettings(
+        PipePublicFormSettingsArgumentsObject $pipePublicFormSettingsArgumentsObject = null
+    ): PublicFormSettingsQueryObject
     {
         $publicFormSettingsQueryObject = new PublicFormSettingsQueryObject('publicFormSettings');
         if ($pipePublicFormSettingsArgumentsObject !== null) {
@@ -261,7 +275,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectStartFormFieldConditions(PipeStartFormFieldConditionsArgumentsObject $pipeStartFormFieldConditionsArgumentsObject = null): FieldConditionQueryObject
+    public function selectStartFormFieldConditions(
+        PipeStartFormFieldConditionsArgumentsObject $pipeStartFormFieldConditionsArgumentsObject = null
+    ): FieldConditionQueryObject
     {
         $fieldConditionQueryObject = new FieldConditionQueryObject('startFormFieldConditions');
         if ($pipeStartFormFieldConditionsArgumentsObject !== null) {
@@ -272,7 +288,9 @@ class PipeQueryObject extends QueryObject
         return $fieldConditionQueryObject;
     }
 
-    public function selectStartFormFields(PipeStartFormFieldsArgumentsObject $pipeStartFormFieldsArgumentsObject = null): PhaseFieldQueryObject
+    public function selectStartFormFields(
+        PipeStartFormFieldsArgumentsObject $pipeStartFormFieldsArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('start_form_fields');
         if ($pipeStartFormFieldsArgumentsObject !== null) {
@@ -283,7 +301,9 @@ class PipeQueryObject extends QueryObject
         return $phaseFieldQueryObject;
     }
 
-    public function selectSubtitleFields(PipeSubtitleFieldsArgumentsObject $pipeSubtitleFieldsArgumentsObject = null): PhaseFieldConnectionQueryObject
+    public function selectSubtitleFields(
+        PipeSubtitleFieldsArgumentsObject $pipeSubtitleFieldsArgumentsObject = null
+    ): PhaseFieldConnectionQueryObject
     {
         $phaseFieldConnectionQueryObject = new PhaseFieldConnectionQueryObject('subtitleFields');
         if ($pipeSubtitleFieldsArgumentsObject !== null) {
@@ -301,7 +321,9 @@ class PipeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectSummaryAttributes(PipeSummaryAttributesArgumentsObject $pipeSummaryAttributesArgumentsObject = null): SummaryAttributeQueryObject
+    public function selectSummaryAttributes(
+        PipeSummaryAttributesArgumentsObject $pipeSummaryAttributesArgumentsObject = null
+    ): SummaryAttributeQueryObject
     {
         $summaryAttributeQueryObject = new SummaryAttributeQueryObject('summary_attributes');
         if ($pipeSummaryAttributesArgumentsObject !== null) {
@@ -312,7 +334,9 @@ class PipeQueryObject extends QueryObject
         return $summaryAttributeQueryObject;
     }
 
-    public function selectSummaryOptions(PipeSummaryOptionsArgumentsObject $pipeSummaryOptionsArgumentsObject = null): SummaryGroupQueryObject
+    public function selectSummaryOptions(
+        PipeSummaryOptionsArgumentsObject $pipeSummaryOptionsArgumentsObject = null
+    ): SummaryGroupQueryObject
     {
         $summaryGroupQueryObject = new SummaryGroupQueryObject('summary_options');
         if ($pipeSummaryOptionsArgumentsObject !== null) {
@@ -323,7 +347,9 @@ class PipeQueryObject extends QueryObject
         return $summaryGroupQueryObject;
     }
 
-    public function selectTitleField(PipeTitleFieldArgumentsObject $pipeTitleFieldArgumentsObject = null): PhaseFieldQueryObject
+    public function selectTitleField(
+        PipeTitleFieldArgumentsObject $pipeTitleFieldArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('title_field');
         if ($pipeTitleFieldArgumentsObject !== null) {

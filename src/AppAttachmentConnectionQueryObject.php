@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class AppAttachmentConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(AppAttachmentConnectionEdgesArgumentsObject $appAttachmentConnectionEdgesArgumentsObject = null): AppAttachmentEdgeQueryObject
+    public function selectEdges(
+        AppAttachmentConnectionEdgesArgumentsObject $appAttachmentConnectionEdgesArgumentsObject = null
+    ): AppAttachmentEdgeQueryObject
     {
         $appAttachmentEdgeQueryObject = new AppAttachmentEdgeQueryObject('edges');
         if ($appAttachmentConnectionEdgesArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class AppAttachmentConnectionQueryObject extends QueryObject
         return $appAttachmentEdgeQueryObject;
     }
 
-    public function selectPageInfo(AppAttachmentConnectionPageInfoArgumentsObject $appAttachmentConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        AppAttachmentConnectionPageInfoArgumentsObject $appAttachmentConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($appAttachmentConnectionPageInfoArgumentsObject !== null) {

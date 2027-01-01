@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class TableRecordQueryObject extends QueryObject
 {
-    public function selectAssignees(TableRecordAssigneesArgumentsObject $tableRecordAssigneesArgumentsObject = null): UserQueryObject
+    public function selectAssignees(
+        TableRecordAssigneesArgumentsObject $tableRecordAssigneesArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('assignees');
         if ($tableRecordAssigneesArgumentsObject !== null) {
@@ -22,7 +24,9 @@ class TableRecordQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCreatedBy(TableRecordCreatedByArgumentsObject $tableRecordCreatedByArgumentsObject = null): UserQueryObject
+    public function selectCreatedBy(
+        TableRecordCreatedByArgumentsObject $tableRecordCreatedByArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('created_by');
         if ($tableRecordCreatedByArgumentsObject !== null) {
@@ -61,7 +65,9 @@ class TableRecordQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectLabels(TableRecordLabelsArgumentsObject $tableRecordLabelsArgumentsObject = null): LabelQueryObject
+    public function selectLabels(
+        TableRecordLabelsArgumentsObject $tableRecordLabelsArgumentsObject = null
+    ): LabelQueryObject
     {
         $labelQueryObject = new LabelQueryObject('labels');
         if ($tableRecordLabelsArgumentsObject !== null) {
@@ -72,7 +78,9 @@ class TableRecordQueryObject extends QueryObject
         return $labelQueryObject;
     }
 
-    public function selectParentRelations(TableRecordParentRelationsArgumentsObject $tableRecordParentRelationsArgumentsObject = null): TableRecordRelationQueryObject
+    public function selectParentRelations(
+        TableRecordParentRelationsArgumentsObject $tableRecordParentRelationsArgumentsObject = null
+    ): TableRecordRelationQueryObject
     {
         $tableRecordRelationQueryObject = new TableRecordRelationQueryObject('parent_relations');
         if ($tableRecordParentRelationsArgumentsObject !== null) {
@@ -90,7 +98,9 @@ class TableRecordQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectRecordFields(TableRecordRecordFieldsArgumentsObject $tableRecordRecordFieldsArgumentsObject = null): TableRecordFieldQueryObject
+    public function selectRecordFields(
+        TableRecordRecordFieldsArgumentsObject $tableRecordRecordFieldsArgumentsObject = null
+    ): TableRecordFieldQueryObject
     {
         $tableRecordFieldQueryObject = new TableRecordFieldQueryObject('record_fields');
         if ($tableRecordRecordFieldsArgumentsObject !== null) {
@@ -101,7 +111,9 @@ class TableRecordQueryObject extends QueryObject
         return $tableRecordFieldQueryObject;
     }
 
-    public function selectStatus(TableRecordStatusArgumentsObject $tableRecordStatusArgumentsObject = null): TableRecordStatusQueryObject
+    public function selectStatus(
+        TableRecordStatusArgumentsObject $tableRecordStatusArgumentsObject = null
+    ): TableRecordStatusQueryObject
     {
         $tableRecordStatusQueryObject = new TableRecordStatusQueryObject('status');
         if ($tableRecordStatusArgumentsObject !== null) {
@@ -112,7 +124,9 @@ class TableRecordQueryObject extends QueryObject
         return $tableRecordStatusQueryObject;
     }
 
-    public function selectSummary(TableRecordSummaryArgumentsObject $tableRecordSummaryArgumentsObject = null): SummaryQueryObject
+    public function selectSummary(
+        TableRecordSummaryArgumentsObject $tableRecordSummaryArgumentsObject = null
+    ): SummaryQueryObject
     {
         $summaryQueryObject = new SummaryQueryObject('summary');
         if ($tableRecordSummaryArgumentsObject !== null) {
@@ -123,7 +137,9 @@ class TableRecordQueryObject extends QueryObject
         return $summaryQueryObject;
     }
 
-    public function selectTable(TableRecordTableArgumentsObject $tableRecordTableArgumentsObject = null): TableQueryObject
+    public function selectTable(
+        TableRecordTableArgumentsObject $tableRecordTableArgumentsObject = null
+    ): TableQueryObject
     {
         $tableQueryObject = new TableQueryObject('table');
         if ($tableRecordTableArgumentsObject !== null) {

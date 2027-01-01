@@ -11,7 +11,9 @@ class CardFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectAssigneeValues(CardFieldAssigneeValuesArgumentsObject $cardFieldAssigneeValuesArgumentsObject = null): UserQueryObject
+    public function selectAssigneeValues(
+        CardFieldAssigneeValuesArgumentsObject $cardFieldAssigneeValuesArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('assignee_values');
         if ($cardFieldAssigneeValuesArgumentsObject !== null) {
@@ -36,7 +38,9 @@ class CardFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectMinimalField(CardFieldFieldArgumentsObject $cardFieldFieldArgumentsObject = null): MinimalFieldQueryObject
+    public function selectMinimalField(
+        CardFieldFieldArgumentsObject $cardFieldFieldArgumentsObject = null
+    ): MinimalFieldQueryObject
     {
         $minimalFieldQueryObject = new MinimalFieldQueryObject('field');
         if ($cardFieldFieldArgumentsObject !== null) {
@@ -68,7 +72,9 @@ class CardFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectLabelValues(CardFieldLabelValuesArgumentsObject $cardFieldLabelValuesArgumentsObject = null): FieldLabelQueryObject
+    public function selectLabelValues(
+        CardFieldLabelValuesArgumentsObject $cardFieldLabelValuesArgumentsObject = null
+    ): FieldLabelQueryObject
     {
         $fieldLabelQueryObject = new FieldLabelQueryObject('label_values');
         if ($cardFieldLabelValuesArgumentsObject !== null) {
@@ -86,7 +92,9 @@ class CardFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhaseField(CardFieldPhaseFieldArgumentsObject $cardFieldPhaseFieldArgumentsObject = null): PhaseFieldQueryObject
+    public function selectPhaseField(
+        CardFieldPhaseFieldArgumentsObject $cardFieldPhaseFieldArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('phase_field');
         if ($cardFieldPhaseFieldArgumentsObject !== null) {

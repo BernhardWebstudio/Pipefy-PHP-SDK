@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class FieldConditionQueryObject extends QueryObject
 {
-    public function selectActions(FieldConditionActionsArgumentsObject $fieldConditionActionsArgumentsObject = null): FieldConditionActionQueryObject
+    public function selectActions(
+        FieldConditionActionsArgumentsObject $fieldConditionActionsArgumentsObject = null
+    ): FieldConditionActionQueryObject
     {
         $fieldConditionActionQueryObject = new FieldConditionActionQueryObject('actions');
         if ($fieldConditionActionsArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class FieldConditionQueryObject extends QueryObject
         return $fieldConditionActionQueryObject;
     }
 
-    public function selectCondition(FieldConditionConditionArgumentsObject $fieldConditionConditionArgumentsObject = null): ConditionQueryObject
+    public function selectCondition(
+        FieldConditionConditionArgumentsObject $fieldConditionConditionArgumentsObject = null
+    ): ConditionQueryObject
     {
         $conditionQueryObject = new ConditionQueryObject('condition');
         if ($fieldConditionConditionArgumentsObject !== null) {
@@ -47,7 +51,9 @@ class FieldConditionQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhase(FieldConditionPhaseArgumentsObject $fieldConditionPhaseArgumentsObject = null): PhaseQueryObject
+    public function selectPhase(
+        FieldConditionPhaseArgumentsObject $fieldConditionPhaseArgumentsObject = null
+    ): PhaseQueryObject
     {
         $phaseQueryObject = new PhaseQueryObject('phase');
         if ($fieldConditionPhaseArgumentsObject !== null) {

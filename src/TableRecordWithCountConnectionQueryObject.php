@@ -4,11 +4,15 @@ namespace GraphQL\SchemaObject;
 
 class TableRecordWithCountConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(TableRecordWithCountConnectionEdgesArgumentsObject $tableRecordWithCountConnectionEdgesArgumentsObject = null): TableRecordEdgeQueryObject
+    public function selectEdges(
+        TableRecordWithCountConnectionEdgesArgumentsObject $tableRecordWithCountConnectionEdgesArgumentsObject = null
+    ): TableRecordEdgeQueryObject
     {
         $tableRecordEdgeQueryObject = new TableRecordEdgeQueryObject('edges');
         if ($tableRecordWithCountConnectionEdgesArgumentsObject !== null) {
-            $tableRecordEdgeQueryObject->appendArguments($tableRecordWithCountConnectionEdgesArgumentsObject->toArray());
+            $tableRecordEdgeQueryObject->appendArguments(
+                $tableRecordWithCountConnectionEdgesArgumentsObject->toArray()
+            );
         }
         $this->selectField($tableRecordEdgeQueryObject);
 
@@ -22,7 +26,9 @@ class TableRecordWithCountConnectionQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPageInfo(TableRecordWithCountConnectionPageInfoArgumentsObject $tableRecordWithCountConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        TableRecordWithCountConnectionPageInfoArgumentsObject $tableRecordWithCountConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($tableRecordWithCountConnectionPageInfoArgumentsObject !== null) {

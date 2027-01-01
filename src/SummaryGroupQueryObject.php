@@ -11,7 +11,9 @@ class SummaryGroupQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectOptions(SummaryGroupOptionsArgumentsObject $summaryGroupOptionsArgumentsObject = null): SummaryOptionQueryObject
+    public function selectOptions(
+        SummaryGroupOptionsArgumentsObject $summaryGroupOptionsArgumentsObject = null
+    ): SummaryOptionQueryObject
     {
         $summaryOptionQueryObject = new SummaryOptionQueryObject('options');
         if ($summaryGroupOptionsArgumentsObject !== null) {

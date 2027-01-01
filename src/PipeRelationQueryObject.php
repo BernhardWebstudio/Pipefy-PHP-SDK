@@ -74,7 +74,9 @@ class PipeRelationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectOwnFieldMaps(PipeRelationOwnFieldMapsArgumentsObject $pipeRelationOwnFieldMapsArgumentsObject = null): FieldMapQueryObject
+    public function selectOwnFieldMaps(
+        PipeRelationOwnFieldMapsArgumentsObject $pipeRelationOwnFieldMapsArgumentsObject = null
+    ): FieldMapQueryObject
     {
         $fieldMapQueryObject = new FieldMapQueryObject('ownFieldMaps');
         if ($pipeRelationOwnFieldMapsArgumentsObject !== null) {

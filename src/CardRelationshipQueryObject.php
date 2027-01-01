@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class CardRelationshipQueryObject extends QueryObject
 {
-    public function selectCards(CardRelationshipCardsArgumentsObject $cardRelationshipCardsArgumentsObject = null): CardQueryObject
+    public function selectCards(
+        CardRelationshipCardsArgumentsObject $cardRelationshipCardsArgumentsObject = null
+    ): CardQueryObject
     {
         $cardQueryObject = new CardQueryObject('cards');
         if ($cardRelationshipCardsArgumentsObject !== null) {
@@ -29,7 +31,9 @@ class CardRelationshipQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPipe(CardRelationshipPipeArgumentsObject $cardRelationshipPipeArgumentsObject = null): PipeQueryObject
+    public function selectPipe(
+        CardRelationshipPipeArgumentsObject $cardRelationshipPipeArgumentsObject = null
+    ): PipeQueryObject
     {
         $pipeQueryObject = new PipeQueryObject('pipe');
         if ($cardRelationshipPipeArgumentsObject !== null) {

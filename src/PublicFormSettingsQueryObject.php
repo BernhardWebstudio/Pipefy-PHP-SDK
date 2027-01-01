@@ -102,7 +102,9 @@ class PublicFormSettingsQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectSubmitterEmailField(PublicFormSettingsSubmitterEmailFieldArgumentsObject $publicFormSettingsSubmitterEmailFieldArgumentsObject = null): MinimalFieldQueryObject
+    public function selectSubmitterEmailField(
+        PublicFormSettingsSubmitterEmailFieldArgumentsObject $publicFormSettingsSubmitterEmailFieldArgumentsObject = null
+    ): MinimalFieldQueryObject
     {
         $minimalFieldQueryObject = new MinimalFieldQueryObject('submitterEmailField');
         if ($publicFormSettingsSubmitterEmailFieldArgumentsObject !== null) {

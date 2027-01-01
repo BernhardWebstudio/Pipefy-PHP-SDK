@@ -18,7 +18,9 @@ class PublicTableRecordQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectSummary(PublicTableRecordSummaryArgumentsObject $publicTableRecordSummaryArgumentsObject = null): SummaryQueryObject
+    public function selectSummary(
+        PublicTableRecordSummaryArgumentsObject $publicTableRecordSummaryArgumentsObject = null
+    ): SummaryQueryObject
     {
         $summaryQueryObject = new SummaryQueryObject('summary');
         if ($publicTableRecordSummaryArgumentsObject !== null) {

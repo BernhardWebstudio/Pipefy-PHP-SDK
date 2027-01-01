@@ -11,7 +11,9 @@ class TableRecordEdgeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectNode(TableRecordEdgeNodeArgumentsObject $tableRecordEdgeNodeArgumentsObject = null): TableRecordQueryObject
+    public function selectNode(
+        TableRecordEdgeNodeArgumentsObject $tableRecordEdgeNodeArgumentsObject = null
+    ): TableRecordQueryObject
     {
         $tableRecordQueryObject = new TableRecordQueryObject('node');
         if ($tableRecordEdgeNodeArgumentsObject !== null) {

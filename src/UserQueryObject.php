@@ -67,7 +67,9 @@ class UserQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPreferences(UserPreferencesArgumentsObject $userPreferencesArgumentsObject = null): UserPreferenceQueryObject
+    public function selectPreferences(
+        UserPreferencesArgumentsObject $userPreferencesArgumentsObject = null
+    ): UserPreferenceQueryObject
     {
         $userPreferenceQueryObject = new UserPreferenceQueryObject('preferences');
         if ($userPreferencesArgumentsObject !== null) {

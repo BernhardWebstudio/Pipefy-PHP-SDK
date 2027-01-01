@@ -18,7 +18,9 @@ class FieldConditionActionQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhase(FieldConditionActionPhaseArgumentsObject $fieldConditionActionPhaseArgumentsObject = null): PhaseQueryObject
+    public function selectPhase(
+        FieldConditionActionPhaseArgumentsObject $fieldConditionActionPhaseArgumentsObject = null
+    ): PhaseQueryObject
     {
         $phaseQueryObject = new PhaseQueryObject('phase');
         if ($fieldConditionActionPhaseArgumentsObject !== null) {
@@ -29,7 +31,9 @@ class FieldConditionActionQueryObject extends QueryObject
         return $phaseQueryObject;
     }
 
-    public function selectPhaseField(FieldConditionActionPhaseFieldArgumentsObject $fieldConditionActionPhaseFieldArgumentsObject = null): PhaseFieldQueryObject
+    public function selectPhaseField(
+        FieldConditionActionPhaseFieldArgumentsObject $fieldConditionActionPhaseFieldArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('phaseField');
         if ($fieldConditionActionPhaseFieldArgumentsObject !== null) {

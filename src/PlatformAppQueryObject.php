@@ -4,11 +4,15 @@ namespace GraphQL\SchemaObject;
 
 class PlatformAppQueryObject extends QueryObject
 {
-    public function selectAttachmentsConnection(PlatformAppAttachmentsConnectionArgumentsObject $platformAppAttachmentsConnectionArgumentsObject = null): AppAttachmentConnectionQueryObject
+    public function selectAttachmentsConnection(
+        PlatformAppAttachmentsConnectionArgumentsObject $platformAppAttachmentsConnectionArgumentsObject = null
+    ): AppAttachmentConnectionQueryObject
     {
         $appAttachmentConnectionQueryObject = new AppAttachmentConnectionQueryObject('attachments_connection');
         if ($platformAppAttachmentsConnectionArgumentsObject !== null) {
-            $appAttachmentConnectionQueryObject->appendArguments($platformAppAttachmentsConnectionArgumentsObject->toArray());
+            $appAttachmentConnectionQueryObject->appendArguments(
+                $platformAppAttachmentsConnectionArgumentsObject->toArray()
+            );
         }
         $this->selectField($appAttachmentConnectionQueryObject);
 

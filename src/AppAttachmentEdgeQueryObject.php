@@ -11,7 +11,9 @@ class AppAttachmentEdgeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectNode(AppAttachmentEdgeNodeArgumentsObject $appAttachmentEdgeNodeArgumentsObject = null): AppAttachmentQueryObject
+    public function selectNode(
+        AppAttachmentEdgeNodeArgumentsObject $appAttachmentEdgeNodeArgumentsObject = null
+    ): AppAttachmentQueryObject
     {
         $appAttachmentQueryObject = new AppAttachmentQueryObject('node');
         if ($appAttachmentEdgeNodeArgumentsObject !== null) {
