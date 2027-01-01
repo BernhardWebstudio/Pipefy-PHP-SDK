@@ -23,7 +23,7 @@ jobs:
       # push changes back
       # note that this might not work with PRs from forks:
       # https://github.com/stefanzweifel/git-auto-commit-action/issues/25
-      - uses: stefanzweifel/git-auto-commit-action@v5
+      - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Automatic Fix of Code Style
           branch: ${{ github.head_ref }}
