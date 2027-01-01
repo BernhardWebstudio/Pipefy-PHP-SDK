@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class ConditionQueryObject extends QueryObject
 {
-    public function selectExpressions(ConditionExpressionsArgumentsObject $conditionExpressionsArgumentsObject = null): ConditionExpressionQueryObject
+    public function selectExpressions(
+        ConditionExpressionsArgumentsObject $conditionExpressionsArgumentsObject = null
+    ): ConditionExpressionQueryObject
     {
         $conditionExpressionQueryObject = new ConditionExpressionQueryObject('expressions');
         if ($conditionExpressionsArgumentsObject !== null) {
@@ -29,7 +31,9 @@ class ConditionQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectRelatedCards(ConditionRelatedCardsArgumentsObject $conditionRelatedCardsArgumentsObject = null): CardQueryObject
+    public function selectRelatedCards(
+        ConditionRelatedCardsArgumentsObject $conditionRelatedCardsArgumentsObject = null
+    ): CardQueryObject
     {
         $cardQueryObject = new CardQueryObject('related_cards');
         if ($conditionRelatedCardsArgumentsObject !== null) {

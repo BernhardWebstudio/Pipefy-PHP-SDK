@@ -11,7 +11,9 @@ class TableRecordFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectAssigneeValues(TableRecordFieldAssigneeValuesArgumentsObject $tableRecordFieldAssigneeValuesArgumentsObject = null): UserQueryObject
+    public function selectAssigneeValues(
+        TableRecordFieldAssigneeValuesArgumentsObject $tableRecordFieldAssigneeValuesArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('assignee_values');
         if ($tableRecordFieldAssigneeValuesArgumentsObject !== null) {
@@ -36,7 +38,9 @@ class TableRecordFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectMinimalField(TableRecordFieldFieldArgumentsObject $tableRecordFieldFieldArgumentsObject = null): MinimalFieldQueryObject
+    public function selectMinimalField(
+        TableRecordFieldFieldArgumentsObject $tableRecordFieldFieldArgumentsObject = null
+    ): MinimalFieldQueryObject
     {
         $minimalFieldQueryObject = new MinimalFieldQueryObject('field');
         if ($tableRecordFieldFieldArgumentsObject !== null) {
@@ -68,7 +72,9 @@ class TableRecordFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectLabelValues(TableRecordFieldLabelValuesArgumentsObject $tableRecordFieldLabelValuesArgumentsObject = null): FieldLabelQueryObject
+    public function selectLabelValues(
+        TableRecordFieldLabelValuesArgumentsObject $tableRecordFieldLabelValuesArgumentsObject = null
+    ): FieldLabelQueryObject
     {
         $fieldLabelQueryObject = new FieldLabelQueryObject('label_values');
         if ($tableRecordFieldLabelValuesArgumentsObject !== null) {
@@ -86,7 +92,9 @@ class TableRecordFieldQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhaseField(TableRecordFieldPhaseFieldArgumentsObject $tableRecordFieldPhaseFieldArgumentsObject = null): PhaseFieldQueryObject
+    public function selectPhaseField(
+        TableRecordFieldPhaseFieldArgumentsObject $tableRecordFieldPhaseFieldArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('phase_field');
         if ($tableRecordFieldPhaseFieldArgumentsObject !== null) {

@@ -82,7 +82,9 @@ class TableQueryObject extends QueryObject
         return $memberQueryObject;
     }
 
-    public function selectMyPermissions(TableMyPermissionsArgumentsObject $tableMyPermissionsArgumentsObject = null): TablePermissionQueryObject
+    public function selectMyPermissions(
+        TableMyPermissionsArgumentsObject $tableMyPermissionsArgumentsObject = null
+    ): TablePermissionQueryObject
     {
         $tablePermissionQueryObject = new TablePermissionQueryObject('my_permissions');
         if ($tableMyPermissionsArgumentsObject !== null) {
@@ -114,7 +116,9 @@ class TableQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectOrganization(TableOrganizationArgumentsObject $tableOrganizationArgumentsObject = null): OrganizationQueryObject
+    public function selectOrganization(
+        TableOrganizationArgumentsObject $tableOrganizationArgumentsObject = null
+    ): OrganizationQueryObject
     {
         $organizationQueryObject = new OrganizationQueryObject('organization');
         if ($tableOrganizationArgumentsObject !== null) {
@@ -132,7 +136,9 @@ class TableQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPublicFormSettings(TablePublicFormSettingsArgumentsObject $tablePublicFormSettingsArgumentsObject = null): PublicFormSettingsQueryObject
+    public function selectPublicFormSettings(
+        TablePublicFormSettingsArgumentsObject $tablePublicFormSettingsArgumentsObject = null
+    ): PublicFormSettingsQueryObject
     {
         $publicFormSettingsQueryObject = new PublicFormSettingsQueryObject('publicFormSettings');
         if ($tablePublicFormSettingsArgumentsObject !== null) {
@@ -150,7 +156,9 @@ class TableQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectStatuses(TableStatusesArgumentsObject $tableStatusesArgumentsObject = null): TableRecordStatusQueryObject
+    public function selectStatuses(
+        TableStatusesArgumentsObject $tableStatusesArgumentsObject = null
+    ): TableRecordStatusQueryObject
     {
         $tableRecordStatusQueryObject = new TableRecordStatusQueryObject('statuses');
         if ($tableStatusesArgumentsObject !== null) {
@@ -161,7 +169,9 @@ class TableQueryObject extends QueryObject
         return $tableRecordStatusQueryObject;
     }
 
-    public function selectSummaryAttributes(TableSummaryAttributesArgumentsObject $tableSummaryAttributesArgumentsObject = null): SummaryAttributeQueryObject
+    public function selectSummaryAttributes(
+        TableSummaryAttributesArgumentsObject $tableSummaryAttributesArgumentsObject = null
+    ): SummaryAttributeQueryObject
     {
         $summaryAttributeQueryObject = new SummaryAttributeQueryObject('summary_attributes');
         if ($tableSummaryAttributesArgumentsObject !== null) {
@@ -172,7 +182,9 @@ class TableQueryObject extends QueryObject
         return $summaryAttributeQueryObject;
     }
 
-    public function selectSummaryOptions(TableSummaryOptionsArgumentsObject $tableSummaryOptionsArgumentsObject = null): SummaryGroupQueryObject
+    public function selectSummaryOptions(
+        TableSummaryOptionsArgumentsObject $tableSummaryOptionsArgumentsObject = null
+    ): SummaryGroupQueryObject
     {
         $summaryGroupQueryObject = new SummaryGroupQueryObject('summary_options');
         if ($tableSummaryOptionsArgumentsObject !== null) {
@@ -183,7 +195,9 @@ class TableQueryObject extends QueryObject
         return $summaryGroupQueryObject;
     }
 
-    public function selectTableFields(TableTableFieldsArgumentsObject $tableTableFieldsArgumentsObject = null): TableFieldQueryObject
+    public function selectTableFields(
+        TableTableFieldsArgumentsObject $tableTableFieldsArgumentsObject = null
+    ): TableFieldQueryObject
     {
         $tableFieldQueryObject = new TableFieldQueryObject('table_fields');
         if ($tableTableFieldsArgumentsObject !== null) {
@@ -194,7 +208,9 @@ class TableQueryObject extends QueryObject
         return $tableFieldQueryObject;
     }
 
-    public function selectTableRecords(TableTableRecordsArgumentsObject $tableTableRecordsArgumentsObject = null): TableRecordConnectionQueryObject
+    public function selectTableRecords(
+        TableTableRecordsArgumentsObject $tableTableRecordsArgumentsObject = null
+    ): TableRecordConnectionQueryObject
     {
         $tableRecordConnectionQueryObject = new TableRecordConnectionQueryObject('table_records');
         if ($tableTableRecordsArgumentsObject !== null) {
@@ -212,7 +228,9 @@ class TableQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectTitleField(TableTitleFieldArgumentsObject $tableTitleFieldArgumentsObject = null): TableFieldQueryObject
+    public function selectTitleField(
+        TableTitleFieldArgumentsObject $tableTitleFieldArgumentsObject = null
+    ): TableFieldQueryObject
     {
         $tableFieldQueryObject = new TableFieldQueryObject('title_field');
         if ($tableTitleFieldArgumentsObject !== null) {

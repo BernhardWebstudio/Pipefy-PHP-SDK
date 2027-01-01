@@ -18,7 +18,9 @@ class ImprovementSettingQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectImprovements(ImprovementSettingImprovementsArgumentsObject $improvementSettingImprovementsArgumentsObject = null): ImprovementQueryObject
+    public function selectImprovements(
+        ImprovementSettingImprovementsArgumentsObject $improvementSettingImprovementsArgumentsObject = null
+    ): ImprovementQueryObject
     {
         $improvementQueryObject = new ImprovementQueryObject('improvements');
         if ($improvementSettingImprovementsArgumentsObject !== null) {

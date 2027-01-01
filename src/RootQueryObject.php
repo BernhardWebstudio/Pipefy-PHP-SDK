@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class RootQueryObject extends QueryObject
 {
-    public function selectAllCards(RootAllCardsArgumentsObject $rootAllCardsArgumentsObject = null): CardConnectionQueryObject
+    public function selectAllCards(
+        RootAllCardsArgumentsObject $rootAllCardsArgumentsObject = null
+    ): CardConnectionQueryObject
     {
         $cardConnectionQueryObject = new CardConnectionQueryObject('allCards');
         if ($rootAllCardsArgumentsObject !== null) {
@@ -37,7 +39,9 @@ class RootQueryObject extends QueryObject
         return $cardConnectionQueryObject;
     }
 
-    public function selectCardsImportations(RootCardsImportationsArgumentsObject $rootCardsImportationsArgumentsObject = null): CardsImportationQueryObject
+    public function selectCardsImportations(
+        RootCardsImportationsArgumentsObject $rootCardsImportationsArgumentsObject = null
+    ): CardsImportationQueryObject
     {
         $cardsImportationQueryObject = new CardsImportationQueryObject('cardsImportations');
         if ($rootCardsImportationsArgumentsObject !== null) {
@@ -48,7 +52,9 @@ class RootQueryObject extends QueryObject
         return $cardsImportationQueryObject;
     }
 
-    public function selectConditionalField(RootConditionalFieldArgumentsObject $rootConditionalFieldArgumentsObject = null): ConditionalFieldQueryObject
+    public function selectConditionalField(
+        RootConditionalFieldArgumentsObject $rootConditionalFieldArgumentsObject = null
+    ): ConditionalFieldQueryObject
     {
         $conditionalFieldQueryObject = new ConditionalFieldQueryObject('conditionalField');
         if ($rootConditionalFieldArgumentsObject !== null) {
@@ -59,18 +65,24 @@ class RootQueryObject extends QueryObject
         return $conditionalFieldQueryObject;
     }
 
-    public function selectConnectedTableRecords(RootConnectedTableRecordsArgumentsObject $rootConnectedTableRecordsArgumentsObject = null): PublicTableRecordConnectionQueryObject
+    public function selectConnectedTableRecords(
+        RootConnectedTableRecordsArgumentsObject $rootConnectedTableRecordsArgumentsObject = null
+    ): PublicTableRecordConnectionQueryObject
     {
         $publicTableRecordConnectionQueryObject = new PublicTableRecordConnectionQueryObject('connectedTableRecords');
         if ($rootConnectedTableRecordsArgumentsObject !== null) {
-            $publicTableRecordConnectionQueryObject->appendArguments($rootConnectedTableRecordsArgumentsObject->toArray());
+            $publicTableRecordConnectionQueryObject->appendArguments(
+                $rootConnectedTableRecordsArgumentsObject->toArray()
+            );
         }
         $this->selectField($publicTableRecordConnectionQueryObject);
 
         return $publicTableRecordConnectionQueryObject;
     }
 
-    public function selectFieldCondition(RootFieldConditionArgumentsObject $rootFieldConditionArgumentsObject = null): FieldConditionQueryObject
+    public function selectFieldCondition(
+        RootFieldConditionArgumentsObject $rootFieldConditionArgumentsObject = null
+    ): FieldConditionQueryObject
     {
         $fieldConditionQueryObject = new FieldConditionQueryObject('fieldCondition');
         if ($rootFieldConditionArgumentsObject !== null) {
@@ -81,7 +93,9 @@ class RootQueryObject extends QueryObject
         return $fieldConditionQueryObject;
     }
 
-    public function selectInboxEmails(RootInboxEmailsArgumentsObject $rootInboxEmailsArgumentsObject = null): InboxEmailQueryObject
+    public function selectInboxEmails(
+        RootInboxEmailsArgumentsObject $rootInboxEmailsArgumentsObject = null
+    ): InboxEmailQueryObject
     {
         $inboxEmailQueryObject = new InboxEmailQueryObject('inbox_emails');
         if ($rootInboxEmailsArgumentsObject !== null) {
@@ -103,7 +117,9 @@ class RootQueryObject extends QueryObject
         return $userQueryObject;
     }
 
-    public function selectOrganization(RootOrganizationArgumentsObject $rootOrganizationArgumentsObject = null): OrganizationQueryObject
+    public function selectOrganization(
+        RootOrganizationArgumentsObject $rootOrganizationArgumentsObject = null
+    ): OrganizationQueryObject
     {
         $organizationQueryObject = new OrganizationQueryObject('organization');
         if ($rootOrganizationArgumentsObject !== null) {
@@ -114,7 +130,9 @@ class RootQueryObject extends QueryObject
         return $organizationQueryObject;
     }
 
-    public function selectOrganizations(RootOrganizationsArgumentsObject $rootOrganizationsArgumentsObject = null): OrganizationQueryObject
+    public function selectOrganizations(
+        RootOrganizationsArgumentsObject $rootOrganizationsArgumentsObject = null
+    ): OrganizationQueryObject
     {
         $organizationQueryObject = new OrganizationQueryObject('organizations');
         if ($rootOrganizationsArgumentsObject !== null) {
@@ -147,7 +165,9 @@ class RootQueryObject extends QueryObject
         return $pipeQueryObject;
     }
 
-    public function selectPipeRelations(RootPipeRelationsArgumentsObject $rootPipeRelationsArgumentsObject = null): PipeRelationQueryObject
+    public function selectPipeRelations(
+        RootPipeRelationsArgumentsObject $rootPipeRelationsArgumentsObject = null
+    ): PipeRelationQueryObject
     {
         $pipeRelationQueryObject = new PipeRelationQueryObject('pipe_relations');
         if ($rootPipeRelationsArgumentsObject !== null) {
@@ -158,7 +178,9 @@ class RootQueryObject extends QueryObject
         return $pipeRelationQueryObject;
     }
 
-    public function selectPipeTemplates(RootPipeTemplatesArgumentsObject $rootPipeTemplatesArgumentsObject = null): PipeTemplateQueryObject
+    public function selectPipeTemplates(
+        RootPipeTemplatesArgumentsObject $rootPipeTemplatesArgumentsObject = null
+    ): PipeTemplateQueryObject
     {
         $pipeTemplateQueryObject = new PipeTemplateQueryObject('pipe_templates');
         if ($rootPipeTemplatesArgumentsObject !== null) {
@@ -180,7 +202,9 @@ class RootQueryObject extends QueryObject
         return $pipeQueryObject;
     }
 
-    public function selectRecordsImportations(RootRecordsImportationsArgumentsObject $rootRecordsImportationsArgumentsObject = null): RecordsImportationQueryObject
+    public function selectRecordsImportations(
+        RootRecordsImportationsArgumentsObject $rootRecordsImportationsArgumentsObject = null
+    ): RecordsImportationQueryObject
     {
         $recordsImportationQueryObject = new RecordsImportationQueryObject('recordsImportations');
         if ($rootRecordsImportationsArgumentsObject !== null) {
@@ -202,7 +226,9 @@ class RootQueryObject extends QueryObject
         return $tableQueryObject;
     }
 
-    public function selectTableRecord(RootTableRecordArgumentsObject $rootTableRecordArgumentsObject = null): TableRecordQueryObject
+    public function selectTableRecord(
+        RootTableRecordArgumentsObject $rootTableRecordArgumentsObject = null
+    ): TableRecordQueryObject
     {
         $tableRecordQueryObject = new TableRecordQueryObject('table_record');
         if ($rootTableRecordArgumentsObject !== null) {
@@ -213,7 +239,9 @@ class RootQueryObject extends QueryObject
         return $tableRecordQueryObject;
     }
 
-    public function selectTableRecords(RootTableRecordsArgumentsObject $rootTableRecordsArgumentsObject = null): TableRecordWithCountConnectionQueryObject
+    public function selectTableRecords(
+        RootTableRecordsArgumentsObject $rootTableRecordsArgumentsObject = null
+    ): TableRecordWithCountConnectionQueryObject
     {
         $tableRecordWithCountConnectionQueryObject = new TableRecordWithCountConnectionQueryObject('table_records');
         if ($rootTableRecordsArgumentsObject !== null) {
@@ -224,7 +252,9 @@ class RootQueryObject extends QueryObject
         return $tableRecordWithCountConnectionQueryObject;
     }
 
-    public function selectTableRelations(RootTableRelationsArgumentsObject $rootTableRelationsArgumentsObject = null): TableRelationQueryObject
+    public function selectTableRelations(
+        RootTableRelationsArgumentsObject $rootTableRelationsArgumentsObject = null
+    ): TableRelationQueryObject
     {
         $tableRelationQueryObject = new TableRelationQueryObject('table_relations');
         if ($rootTableRelationsArgumentsObject !== null) {

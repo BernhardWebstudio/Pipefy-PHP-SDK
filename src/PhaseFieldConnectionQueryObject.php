@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class PhaseFieldConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(PhaseFieldConnectionEdgesArgumentsObject $phaseFieldConnectionEdgesArgumentsObject = null): PhaseFieldEdgeQueryObject
+    public function selectEdges(
+        PhaseFieldConnectionEdgesArgumentsObject $phaseFieldConnectionEdgesArgumentsObject = null
+    ): PhaseFieldEdgeQueryObject
     {
         $phaseFieldEdgeQueryObject = new PhaseFieldEdgeQueryObject('edges');
         if ($phaseFieldConnectionEdgesArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class PhaseFieldConnectionQueryObject extends QueryObject
         return $phaseFieldEdgeQueryObject;
     }
 
-    public function selectPageInfo(PhaseFieldConnectionPageInfoArgumentsObject $phaseFieldConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        PhaseFieldConnectionPageInfoArgumentsObject $phaseFieldConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($phaseFieldConnectionPageInfoArgumentsObject !== null) {

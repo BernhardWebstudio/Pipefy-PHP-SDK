@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class TableRecordConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(TableRecordConnectionEdgesArgumentsObject $tableRecordConnectionEdgesArgumentsObject = null): TableRecordEdgeQueryObject
+    public function selectEdges(
+        TableRecordConnectionEdgesArgumentsObject $tableRecordConnectionEdgesArgumentsObject = null
+    ): TableRecordEdgeQueryObject
     {
         $tableRecordEdgeQueryObject = new TableRecordEdgeQueryObject('edges');
         if ($tableRecordConnectionEdgesArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class TableRecordConnectionQueryObject extends QueryObject
         return $tableRecordEdgeQueryObject;
     }
 
-    public function selectPageInfo(TableRecordConnectionPageInfoArgumentsObject $tableRecordConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        TableRecordConnectionPageInfoArgumentsObject $tableRecordConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($tableRecordConnectionPageInfoArgumentsObject !== null) {

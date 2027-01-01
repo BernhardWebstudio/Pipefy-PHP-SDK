@@ -11,7 +11,9 @@ class AttachmentQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCreatedBy(AttachmentCreatedByArgumentsObject $attachmentCreatedByArgumentsObject = null): UserQueryObject
+    public function selectCreatedBy(
+        AttachmentCreatedByArgumentsObject $attachmentCreatedByArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('createdBy');
         if ($attachmentCreatedByArgumentsObject !== null) {
@@ -22,7 +24,9 @@ class AttachmentQueryObject extends QueryObject
         return $userQueryObject;
     }
 
-    public function selectMinimalField(AttachmentFieldArgumentsObject $attachmentFieldArgumentsObject = null): MinimalFieldQueryObject
+    public function selectMinimalField(
+        AttachmentFieldArgumentsObject $attachmentFieldArgumentsObject = null
+    ): MinimalFieldQueryObject
     {
         $minimalFieldQueryObject = new MinimalFieldQueryObject('field');
         if ($attachmentFieldArgumentsObject !== null) {

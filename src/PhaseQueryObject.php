@@ -15,7 +15,9 @@ class PhaseQueryObject extends QueryObject
         return $cardConnectionQueryObject;
     }
 
-    public function selectCardsCanBeMovedToPhases(PhaseCardsCanBeMovedToPhasesArgumentsObject $phaseCardsCanBeMovedToPhasesArgumentsObject = null): \GraphQL\SchemaObject\PhaseQueryObject
+    public function selectCardsCanBeMovedToPhases(
+        PhaseCardsCanBeMovedToPhasesArgumentsObject $phaseCardsCanBeMovedToPhasesArgumentsObject = null
+    ): \GraphQL\SchemaObject\PhaseQueryObject
     {
         $self = new self('cards_can_be_moved_to_phases');
         if ($phaseCardsCanBeMovedToPhasesArgumentsObject !== null) {
@@ -68,7 +70,9 @@ class PhaseQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectFieldConditions(PhaseFieldConditionsArgumentsObject $phaseFieldConditionsArgumentsObject = null): FieldConditionQueryObject
+    public function selectFieldConditions(
+        PhaseFieldConditionsArgumentsObject $phaseFieldConditionsArgumentsObject = null
+    ): FieldConditionQueryObject
     {
         $fieldConditionQueryObject = new FieldConditionQueryObject('fieldConditions');
         if ($phaseFieldConditionsArgumentsObject !== null) {

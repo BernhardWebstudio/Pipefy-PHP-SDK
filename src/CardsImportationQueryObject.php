@@ -11,7 +11,9 @@ class CardsImportationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectCreatedBy(CardsImportationCreatedByArgumentsObject $cardsImportationCreatedByArgumentsObject = null): UserQueryObject
+    public function selectCreatedBy(
+        CardsImportationCreatedByArgumentsObject $cardsImportationCreatedByArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('createdBy');
         if ($cardsImportationCreatedByArgumentsObject !== null) {

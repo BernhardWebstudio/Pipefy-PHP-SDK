@@ -18,9 +18,7 @@ class ReferenceConnectorFieldInputInputObject extends InputObject
         return $this;
     }
 
-    public function setNextConnectorField(
-        self $referenceConnectorFieldInputInputObject
-    ): static {
+    public function setNextConnectorField(self $referenceConnectorFieldInputInputObject): static {
         $this->nextConnectorField = $referenceConnectorFieldInputInputObject;
 
         return $this;

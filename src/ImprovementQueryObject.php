@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class ImprovementQueryObject extends QueryObject
 {
-    public function selectApp(ImprovementAppArgumentsObject $improvementAppArgumentsObject = null): PlatformAppQueryObject
+    public function selectApp(
+        ImprovementAppArgumentsObject $improvementAppArgumentsObject = null
+    ): PlatformAppQueryObject
     {
         $platformAppQueryObject = new PlatformAppQueryObject('app');
         if ($improvementAppArgumentsObject !== null) {
@@ -43,7 +45,9 @@ class ImprovementQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectLink(ImprovementLinkArgumentsObject $improvementLinkArgumentsObject = null): HelpLinkQueryObject
+    public function selectLink(
+        ImprovementLinkArgumentsObject $improvementLinkArgumentsObject = null
+    ): HelpLinkQueryObject
     {
         $helpLinkQueryObject = new HelpLinkQueryObject('link');
         if ($improvementLinkArgumentsObject !== null) {

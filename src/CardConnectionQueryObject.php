@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class CardConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(CardConnectionEdgesArgumentsObject $cardConnectionEdgesArgumentsObject = null): CardEdgeQueryObject
+    public function selectEdges(
+        CardConnectionEdgesArgumentsObject $cardConnectionEdgesArgumentsObject = null
+    ): CardEdgeQueryObject
     {
         $cardEdgeQueryObject = new CardEdgeQueryObject('edges');
         if ($cardConnectionEdgesArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class CardConnectionQueryObject extends QueryObject
         return $cardEdgeQueryObject;
     }
 
-    public function selectPageInfo(CardConnectionPageInfoArgumentsObject $cardConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        CardConnectionPageInfoArgumentsObject $cardConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($cardConnectionPageInfoArgumentsObject !== null) {

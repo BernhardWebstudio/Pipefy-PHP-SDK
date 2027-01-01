@@ -11,7 +11,9 @@ class PublicTableRecordEdgeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectNode(PublicTableRecordEdgeNodeArgumentsObject $publicTableRecordEdgeNodeArgumentsObject = null): PublicTableRecordQueryObject
+    public function selectNode(
+        PublicTableRecordEdgeNodeArgumentsObject $publicTableRecordEdgeNodeArgumentsObject = null
+    ): PublicTableRecordQueryObject
     {
         $publicTableRecordQueryObject = new PublicTableRecordQueryObject('node');
         if ($publicTableRecordEdgeNodeArgumentsObject !== null) {

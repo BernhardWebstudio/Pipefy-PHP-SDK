@@ -25,7 +25,9 @@ class OrganizationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectMembers(OrganizationMembersArgumentsObject $organizationMembersArgumentsObject = null): MemberQueryObject
+    public function selectMembers(
+        OrganizationMembersArgumentsObject $organizationMembersArgumentsObject = null
+    ): MemberQueryObject
     {
         $memberQueryObject = new MemberQueryObject('members');
         if ($organizationMembersArgumentsObject !== null) {
@@ -57,7 +59,9 @@ class OrganizationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPipes(OrganizationPipesArgumentsObject $organizationPipesArgumentsObject = null): PipeQueryObject
+    public function selectPipes(
+        OrganizationPipesArgumentsObject $organizationPipesArgumentsObject = null
+    ): PipeQueryObject
     {
         $pipeQueryObject = new PipeQueryObject('pipes');
         if ($organizationPipesArgumentsObject !== null) {
@@ -75,7 +79,9 @@ class OrganizationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectTables(OrganizationTablesArgumentsObject $organizationTablesArgumentsObject = null): TableConnectionQueryObject
+    public function selectTables(
+        OrganizationTablesArgumentsObject $organizationTablesArgumentsObject = null
+    ): TableConnectionQueryObject
     {
         $tableConnectionQueryObject = new TableConnectionQueryObject('tables');
         if ($organizationTablesArgumentsObject !== null) {
@@ -86,7 +92,9 @@ class OrganizationQueryObject extends QueryObject
         return $tableConnectionQueryObject;
     }
 
-    public function selectUsers(OrganizationUsersArgumentsObject $organizationUsersArgumentsObject = null): UserQueryObject
+    public function selectUsers(
+        OrganizationUsersArgumentsObject $organizationUsersArgumentsObject = null
+    ): UserQueryObject
     {
         $userQueryObject = new UserQueryObject('users');
         if ($organizationUsersArgumentsObject !== null) {

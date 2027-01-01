@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class InboxEmailQueryObject extends QueryObject
 {
-    public function selectAttachments(InboxEmailAttachmentsArgumentsObject $inboxEmailAttachmentsArgumentsObject = null): EmailAttachmentQueryObject
+    public function selectAttachments(
+        InboxEmailAttachmentsArgumentsObject $inboxEmailAttachmentsArgumentsObject = null
+    ): EmailAttachmentQueryObject
     {
         $emailAttachmentQueryObject = new EmailAttachmentQueryObject('attachments');
         if ($inboxEmailAttachmentsArgumentsObject !== null) {

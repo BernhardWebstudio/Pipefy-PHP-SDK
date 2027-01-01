@@ -11,7 +11,9 @@ class PhaseFieldEdgeQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectNode(PhaseFieldEdgeNodeArgumentsObject $phaseFieldEdgeNodeArgumentsObject = null): PhaseFieldQueryObject
+    public function selectNode(
+        PhaseFieldEdgeNodeArgumentsObject $phaseFieldEdgeNodeArgumentsObject = null
+    ): PhaseFieldQueryObject
     {
         $phaseFieldQueryObject = new PhaseFieldQueryObject('node');
         if ($phaseFieldEdgeNodeArgumentsObject !== null) {

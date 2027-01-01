@@ -18,11 +18,15 @@ class TableRecordRelationQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectRepoItems(TableRecordRelationRepoItemsArgumentsObject $tableRecordRelationRepoItemsArgumentsObject = null): RepoItemTypesConnectionQueryObject
+    public function selectRepoItems(
+        TableRecordRelationRepoItemsArgumentsObject $tableRecordRelationRepoItemsArgumentsObject = null
+    ): RepoItemTypesConnectionQueryObject
     {
         $repoItemTypesConnectionQueryObject = new RepoItemTypesConnectionQueryObject('repo_items');
         if ($tableRecordRelationRepoItemsArgumentsObject !== null) {
-            $repoItemTypesConnectionQueryObject->appendArguments($tableRecordRelationRepoItemsArgumentsObject->toArray());
+            $repoItemTypesConnectionQueryObject->appendArguments(
+                $tableRecordRelationRepoItemsArgumentsObject->toArray()
+            );
         }
         $this->selectField($repoItemTypesConnectionQueryObject);
 

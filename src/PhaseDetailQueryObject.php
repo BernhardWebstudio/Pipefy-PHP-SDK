@@ -53,7 +53,9 @@ class PhaseDetailQueryObject extends QueryObject
         return $this;
     }
 
-    public function selectPhase(PhaseDetailPhaseArgumentsObject $phaseDetailPhaseArgumentsObject = null): PhaseQueryObject
+    public function selectPhase(
+        PhaseDetailPhaseArgumentsObject $phaseDetailPhaseArgumentsObject = null
+    ): PhaseQueryObject
     {
         $phaseQueryObject = new PhaseQueryObject('phase');
         if ($phaseDetailPhaseArgumentsObject !== null) {

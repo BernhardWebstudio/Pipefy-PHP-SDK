@@ -4,7 +4,9 @@ namespace GraphQL\SchemaObject;
 
 class RepoItemTypesConnectionQueryObject extends QueryObject
 {
-    public function selectEdges(RepoItemTypesConnectionEdgesArgumentsObject $repoItemTypesConnectionEdgesArgumentsObject = null): RepoItemTypesEdgeQueryObject
+    public function selectEdges(
+        RepoItemTypesConnectionEdgesArgumentsObject $repoItemTypesConnectionEdgesArgumentsObject = null
+    ): RepoItemTypesEdgeQueryObject
     {
         $repoItemTypesEdgeQueryObject = new RepoItemTypesEdgeQueryObject('edges');
         if ($repoItemTypesConnectionEdgesArgumentsObject !== null) {
@@ -15,7 +17,9 @@ class RepoItemTypesConnectionQueryObject extends QueryObject
         return $repoItemTypesEdgeQueryObject;
     }
 
-    public function selectPageInfo(RepoItemTypesConnectionPageInfoArgumentsObject $repoItemTypesConnectionPageInfoArgumentsObject = null): PageInfoQueryObject
+    public function selectPageInfo(
+        RepoItemTypesConnectionPageInfoArgumentsObject $repoItemTypesConnectionPageInfoArgumentsObject = null
+    ): PageInfoQueryObject
     {
         $pageInfoQueryObject = new PageInfoQueryObject('pageInfo');
         if ($repoItemTypesConnectionPageInfoArgumentsObject !== null) {
